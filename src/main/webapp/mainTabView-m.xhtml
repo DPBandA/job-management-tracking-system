@@ -61,11 +61,23 @@ Email: info@dpbennett.com.jm
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Labels'}" >
-                                <ui:include src="label/labelsTab.xhtml" /> 
+                                <ui:include src="label/labelsTab-m.xhtml" /> 
+                            </h:panelGroup> 
+                            
+                             <h:panelGroup rendered="#{t.id == 'Compliance Settings'}" >
+                                <ui:include src="label/complianceOptionsTab-m.xhtml" /> 
+                            </h:panelGroup>
+
+                            <h:panelGroup rendered="#{t.id == 'Energy Efficiency Settings'}" >
+                                <ui:include src="label/energyEfficiencyOptionsTab-m.xhtml" /> 
+                            </h:panelGroup>
+
+                            <h:panelGroup rendered="#{t.id == 'LabelPrint Settings'}" >
+                                <ui:include src="label/labelPrintOptionsTab-m.xhtml" /> 
                             </h:panelGroup> 
 
                             <h:panelGroup rendered="#{t.id == 'Human Resource'}" >
-                                <ui:include src="hr/hrmTab.xhtml" /> 
+                                <ui:include src="hr/hrmTab-m.xhtml" /> 
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'System Administration'}" >
@@ -77,75 +89,75 @@ Email: info@dpbennett.com.jm
                             </h:panelGroup>  
 
                             <h:panelGroup rendered="#{t.id == 'Proforma Invoices'}">                                
-                                <ui:include src="job/finance/proformaInvoicesTab.xhtml" /> 
+                                <ui:include src="job/finance/proformaInvoicesTab-m.xhtml" /> 
                             </h:panelGroup>
 
                             <h:panelGroup  rendered="#{t.id == 'Financial Administration'}">
-                                <ui:include src="finance/financialAdminTab.xhtml" /> 
+                                <ui:include src="finance/financialAdminTab-m.xhtml" /> 
                             </h:panelGroup> 
 
                             <h:panelGroup rendered="#{t.id == 'Purchase Requisitions'}" >
-                                <ui:include src="finance/purch/purchreqsTab.xhtml" />                                                                
+                                <ui:include src="finance/purch/purchreqsTab-m.xhtml" />                                                                
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Inventory'}" >
-                                <ui:include src="finance/ims/inventoryTab.xhtml" />                                                                
+                                <ui:include src="finance/ims/inventoryTab-m.xhtml" />                                                                
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Inventory Requisitions'}" >
-                                <ui:include src="finance/ims/inventoryRequisitionTab.xhtml" />                                                                
+                                <ui:include src="finance/ims/inventoryRequisitionTab-m.xhtml" />                                                                
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Suppliers'}" >
-                                <ui:include src="finance/purch/suppliersTab.xhtml" />                                                                
+                                <ui:include src="finance/purch/suppliersTab-m.xhtml" />                                                                
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Inventory Products'}" >
-                                <ui:include src="finance/ims/inventoryProductBrowser.xhtml" />                                                                
+                                <ui:include src="finance/ims/inventoryProductBrowser-m.xhtml" />                                                                
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Market Products'}" >
-                                <ui:include src="finance/marketProductBrowser.xhtml" />                                                                
+                                <ui:include src="finance/marketProductBrowser-m.xhtml" />                                                                
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Report Templates'}" >
-                                <ui:include src="report/reportTemplatesTab.xhtml" />                                                               
+                                <ui:include src="report/reportTemplatesTab-m.xhtml" />                                                               
                             </h:panelGroup>   
 
                             <h:panelGroup  rendered="#{t.id == 'Surveys'}">
-                                <ui:include src="compliance/survey/surveysTab.xhtml" /> 
+                                <ui:include src="compliance/survey/surveysTab-m.xhtml" /> 
                             </h:panelGroup> 
 
                             <h:panelGroup  rendered="#{t.id == 'Complaints'}">
-                                <ui:include src="compliance/complaint/complaintsTab.xhtml" /> 
+                                <ui:include src="compliance/complaint/complaintsTab-m.xhtml" /> 
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Standards'}" >
-                                <ui:include src="compliance/standard/standardsTab.xhtml" />                                                                
+                                <ui:include src="compliance/standard/standardsTab-m.xhtml" />                                                                
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Factory Inspections'}" >
-                                <ui:include src="compliance/factory/factoryInspectionsTab.xhtml" />                                                                
+                                <ui:include src="compliance/factory/factoryInspectionsTab-m.xhtml" />                                                                
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Manufacturers/Factories'}" >
-                                <ui:include src="compliance/factory/manufacturersTab.xhtml"/>  
+                                <ui:include src="compliance/factory/manufacturersTab-m.xhtml"/>  
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Factories'}" >
-                                <ui:include src="foodsafety/foodFactoriesTab.xhtml"/>  
+                                <ui:include src="foodsafety/foodFactoriesTab-m.xhtml"/>  
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Petrol Stations'}" >
-                                <ui:include src="legalmet/petrolStationsTab.xhtml"/>  
+                                <ui:include src="legalmet/petrolStationsTab-m.xhtml"/>  
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Scales'}" >
-                                <ui:include src="legalmet/scalesTab.xhtml"/>  
+                                <ui:include src="legalmet/scalesTab-m.xhtml"/>  
                             </h:panelGroup>
 
                             <h:panelGroup rendered="#{t.id == 'Legal Documents'}">                                
-                                <ui:include src="legal/documentBrowser.xhtml" />   
+                                <ui:include src="legal/documentBrowser-m.xhtml" />   
                             </h:panelGroup> 
 
                         </p:tab>
