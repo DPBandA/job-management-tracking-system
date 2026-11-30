@@ -31,7 +31,7 @@ Email: info@dpbennett.com.jm
         <p:toolbarGroup align="left" > 
             <p:commandButton title="Create new proforma invoice" 
                              value="New"                                                     
-                             actionListener="#{jobFinanceManager.createNewProformaInvoice}"
+                             actionListener="#{jobFinanceManager.createNewProformaInvoice('jobDialog')}"
                              global="true"
                              process="@this"
                              icon="pi pi-plus">
@@ -114,7 +114,7 @@ Email: info@dpbennett.com.jm
 
         <p:column>
             <p:commandButton title="View or edit proforma" 
-                             actionListener="#{jobManager.editJob}"
+                             actionListener="#{jobManager.editJob('jobDialog')}"
                              update=""
                              global="true"
                              process="@this"
